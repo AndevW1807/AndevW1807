@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Status-Open%20to%20remote-FF2E4D?style=for-the-badge&labelColor=07090C" alt="Open to remote work">
 </p>
 
-### `> whoami`
+<img src="./assets/header-about.svg" alt="About me" width="100%">
 
 - Full Stack developer with **5+ years** building enterprise web apps: document management and HR systems.
 - Front end: **Angular + TypeScript + RxJS**, interfaces built from Figma, clean and maintainable components.
@@ -18,13 +18,13 @@
 - I bring **AI into the dev workflow** (Claude, Cursor, Copilot). Certified by Anthropic as Claude Developer & Associate.
 - Based in **Bucaramanga, Colombia** · Español nativo · English B1.
 
-### `> ls ./stack`
+<img src="./assets/header-stack.svg" alt="Tech stack" width="100%">
 
 <p>
   <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,java,spring,nestjs,nodejs,mysql,flutter,dart,git,github,figma&perline=8&theme=dark" alt="Tech stack">
 </p>
 
-### `> ls ./projects`
+<img src="./assets/header-projects.svg" alt="Projects" width="100%">
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -32,7 +32,11 @@
 | [**Deportal**](https://github.com/AndevW1807/Deportal) | Sports court booking: pricing with discounts, waitlist and admin panel | Spring Boot · Angular · MySQL · JWT |
 | [**TodoLab-Mobile**](https://github.com/AndevW1807/TodoLab-Mobile) | Task app with priorities and recurring rules, as a monorepo | NestJS · Flutter · MySQL · pnpm |
 
+<img src="./assets/header-stats.svg" alt="Stats" width="100%">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-dark.svg">
   <img alt="Skills, employment record and certifications" src="./assets/sheet-light.svg" width="100%">
 </picture>
+
+<img src="./assets/footer.svg" alt="End of transmission" width="100%">
