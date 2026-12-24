@@ -16,7 +16,7 @@
 - Front end: **Angular + TypeScript + RxJS**, design systems built from Figma, clean and maintainable components.
 - Back end: **REST APIs with Java / Spring Boot** and **NestJS**: server-side pagination, multi-step flows, business validation, file generation.
 - I bring **AI into the dev workflow** (Claude, Cursor, Copilot). Certified by Anthropic as Claude Developer & Associate.
-- Based in **Bucaramanga, Colombia** 🇨🇴 · Español nativo · English B1.
+- Based in **Bucaramanga, Colombia** · Español nativo · English B1.
 
 ### 🛠️ Tech stack
 
