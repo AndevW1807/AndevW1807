@@ -1,16 +1,38 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img alt="Andrés Barajas, Full Stack Developer" src="./assets/banner-light.svg" width="100%">
+</picture>
 
-<!--
-**AndevW1807/AndevW1807** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/andres-felipe-barajas-wellman/"><img src="https://img.shields.io/badge/LinkedIn-Andrés%20Barajas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.credly.com/badges/63c3ab11-55e9-48d0-86ea-f55015d7ca17"><img src="https://img.shields.io/badge/Claude%20Certified-Developer-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Certified Developer"></a>
+  <a href="https://www.credly.com/badges/df5e90d2-476b-42bb-b508-fb294a55e16f"><img src="https://img.shields.io/badge/Claude%20Certified-Associate-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Certified Associate"></a>
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20work-2EA44F?style=for-the-badge" alt="Open to remote work">
+</p>
 
-Here are some ideas to get you started:
+### 👾 About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Full Stack developer with **5+ years** building enterprise web apps: document management and HR systems.
+- Front end: **Angular + TypeScript + RxJS**, design systems built from Figma, clean and maintainable components.
+- Back end: **REST APIs with Java / Spring Boot** and **NestJS**: server-side pagination, multi-step flows, business validation, file generation.
+- I bring **AI into the dev workflow** (Claude, Cursor, Copilot). Certified by Anthropic as Claude Developer & Associate.
+- Based in **Bucaramanga, Colombia** 🇨🇴 · Español nativo · English B1.
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,java,spring,nestjs,nodejs,mysql,flutter,dart,git,github,figma&perline=8" alt="Tech stack">
+</p>
+
+### 🎮 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**PortFolio**](https://github.com/AndevW1807/PortFolio) | Interactive pixel-art portfolio: walk my character through the places I've worked | Angular · TypeScript · SCSS |
+| [**Deportal**](https://github.com/AndevW1807/Deportal) | Sports court booking: pricing with discounts, waitlist and admin panel | Spring Boot · Angular · MySQL · JWT |
+| [**TodoLab-Mobile**](https://github.com/AndevW1807/TodoLab-Mobile) | Task app with priorities and recurring rules, as a monorepo | NestJS · Flutter · MySQL · pnpm |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-dark.svg">
+  <img alt="Skills, experience and certifications" src="./assets/sheet-light.svg" width="100%">
+</picture>
