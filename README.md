@@ -4,27 +4,27 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/andres-felipe-barajas-wellman/"><img src="https://img.shields.io/badge/LinkedIn-Andrés%20Barajas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.credly.com/badges/63c3ab11-55e9-48d0-86ea-f55015d7ca17"><img src="https://img.shields.io/badge/Claude%20Certified-Developer-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Certified Developer"></a>
-  <a href="https://www.credly.com/badges/df5e90d2-476b-42bb-b508-fb294a55e16f"><img src="https://img.shields.io/badge/Claude%20Certified-Associate-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Certified Associate"></a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20work-2EA44F?style=for-the-badge" alt="Open to remote work">
+  <a href="https://www.linkedin.com/in/andres-felipe-barajas-wellman/"><img src="https://img.shields.io/badge/LinkedIn-Andrés%20Barajas-19D3FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=07090C" alt="LinkedIn"></a>
+  <a href="https://www.credly.com/badges/63c3ab11-55e9-48d0-86ea-f55015d7ca17"><img src="https://img.shields.io/badge/Claude%20Certified-Developer-19D3FF?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=07090C" alt="Claude Certified Developer"></a>
+  <a href="https://www.credly.com/badges/df5e90d2-476b-42bb-b508-fb294a55e16f"><img src="https://img.shields.io/badge/Claude%20Certified-Associate-19D3FF?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=07090C" alt="Claude Certified Associate"></a>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20remote-FF2E4D?style=for-the-badge&labelColor=07090C" alt="Open to remote work">
 </p>
 
-### 👾 About me
+### `> whoami`
 
 - Full Stack developer with **5+ years** building enterprise web apps: document management and HR systems.
-- Front end: **Angular + TypeScript + RxJS**, design systems built from Figma, clean and maintainable components.
+- Front end: **Angular + TypeScript + RxJS**, interfaces built from Figma, clean and maintainable components.
 - Back end: **REST APIs with Java / Spring Boot** and **NestJS**: server-side pagination, multi-step flows, business validation, file generation.
 - I bring **AI into the dev workflow** (Claude, Cursor, Copilot). Certified by Anthropic as Claude Developer & Associate.
 - Based in **Bucaramanga, Colombia** · Español nativo · English B1.
 
-### 🛠️ Tech stack
+### `> ls ./stack`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,java,spring,nestjs,nodejs,mysql,flutter,dart,git,github,figma&perline=8" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,java,spring,nestjs,nodejs,mysql,flutter,dart,git,github,figma&perline=8&theme=dark" alt="Tech stack">
 </p>
 
-### 🎮 Featured projects
+### `> ls ./projects`
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -34,5 +34,5 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sheet-dark.svg">
-  <img alt="Skills, experience and certifications" src="./assets/sheet-light.svg" width="100%">
+  <img alt="Skills, employment record and certifications" src="./assets/sheet-light.svg" width="100%">
 </picture>
